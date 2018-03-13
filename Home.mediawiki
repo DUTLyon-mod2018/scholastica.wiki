@@ -1,4 +1,4 @@
 # Scholastica
 
 ## Tutoriels
-Initiation git
+[[Initiation git]]
