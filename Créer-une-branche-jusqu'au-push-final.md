@@ -6,9 +6,9 @@
 
 3. Ajouter les fichiers modifiés à la branche
 
-`git status`
-`git add nom_du_fichier`
-`git status`
+`git status
+git add nom_du_fichier
+git status`
 
 Les fichiers modifiés doivent être en vert après avoir été ajoutés.
 
