@@ -6,9 +6,11 @@
 
 3. Ajouter les fichiers modifiés à la branche
 
-`git status
-git add nom_du_fichier
-git status`
+`git status`
+
+`git add nom_du_fichier`
+
+`git status`
 
 Les fichiers modifiés doivent être en vert après avoir été ajoutés.
 
@@ -23,6 +25,9 @@ Les fichiers modifiés doivent être en vert après avoir été ajoutés.
 6. Merger la branche avec le master
 
 `git checkout master`
+
 `git pull`
+
 `git merge nom_de_la_branche`
+
 `git push origin master`
