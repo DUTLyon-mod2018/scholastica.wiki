@@ -10,7 +10,7 @@
 
 5. dans git bash, copier
 
-`git clone git@github.com:DUTLyon-mod2018/scholastica.git`
+`git clone https://github.com/DUTLyon-mod2018/scholastica.git`
 
 6. rentrer dans le dossier
 
