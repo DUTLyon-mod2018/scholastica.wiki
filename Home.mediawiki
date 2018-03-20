@@ -1,4 +1,0 @@
-# Scholastica
-
-## Tutoriels
-[[Initiation git]]
