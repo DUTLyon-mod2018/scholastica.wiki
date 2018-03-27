@@ -5,5 +5,5 @@
 * [[Créer une branche jusqu'au push final]]
 * [[Gérer les branches]]
 
-## Écrans
-* [[Création d'enfants simplifiée]]
+## Spécification fonctionnelle détaillée
+* [[CrEnfantSimp : Création d'enfants simplifiée]]
