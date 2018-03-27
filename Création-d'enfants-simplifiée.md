@@ -4,6 +4,12 @@
 
 L'écran est accessible uniquement en création depuis l'écran [[CrEnfant]].
 
+## Champs
+
+* Nom : nom de l'enfant (obligatoire)
+* Prénom : prénom de l'enfant (obligatoire)
+* Date de naissance : date de naissance de l'enfant (obligatoire)
+
 ## Actions
 
 * Valider : enregistrer les données dans la base.
