@@ -2,7 +2,7 @@
 
 ## Accès à l'écran
 
-L'écran est accessible en création/modification/consultation depuis les écrans [[CrEnfant]] ou [[RechAdulte]].
+L'écran est accessible en création/modification/consultation depuis les écrans [[CrEnfant]] ou [[RechAdulte]]. Si on accède à l'écran en modification ou consultation, les données concernant l'adulte choisi sont chargées depuis la BDD.
 
 ## Champs
 
